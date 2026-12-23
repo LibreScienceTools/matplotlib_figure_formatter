@@ -1,2 +1,4 @@
 build
 matplotlib_figure_formatter.egg-info
+__pycache__
+generate_examples.py
