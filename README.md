@@ -315,7 +315,6 @@ matplotlib_figure_formatter/
 ├── setup.py               # Package installation script
 ├── __init__.py            # Package initialization
 ├── install_package.ps1    # PowerShell installation script
-├── generate_examples.py   # Script to generate example images
 ├── docs/                  # Documentation directory
 │   ├── images/            # Generated example images
 │   │   ├── simple_line_plot.png
